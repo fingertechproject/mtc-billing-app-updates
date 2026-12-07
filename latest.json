@@ -1,7 +1,7 @@
 {
-  "versionName": "v1.0.1",
-  "versionCode": 31,
-  "releaseNotes": "MTC Billing v1.0.1. See the GitHub release for details.",
-  "apkUrl": "https://github.com/fingertechproject/mtc-billing-app-updates/releases/download/v1.0.1/MTC-Billing-App-v1.0.1.apk",
-  "sha256": "b0c8822b5505ee3b258b0aba22eb4a3e2419cc5072a047caa2944d95e1ffa239"
+  "versionName": "v1.0.4",
+  "versionCode": 40,
+  "releaseNotes": "MTC Billing v1.0.4. See the GitHub release for details.",
+  "apkUrl": "https://github.com/fingertechproject/mtc-billing-app-updates/releases/download/v1.0.4/MTC-Billing-App-v1.0.4.apk",
+  "sha256": "fefd9cade7b80b541f360af7984ad8ddad03a5f2a4c63c01c2c552c80ee30834"
 }
